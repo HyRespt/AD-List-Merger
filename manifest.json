@@ -1,85 +1,85 @@
 {
   "application": "AD-List-Merger",
   "chunk_size_bytes": 40000000,
-  "domain_count": 6277462,
-  "duplicate_domain_count": 1797675,
+  "domain_count": 6283099,
+  "duplicate_domain_count": 1806515,
   "files": [
     {
-      "bytes": 39034136,
+      "bytes": 39056414,
       "path": "combined_blocklist.txt.gz",
-      "sha256": "de5b882834e2454db7e684495ce06edfa23ce964b8d222523b356716ceae5b65"
+      "sha256": "83b8e36744e13b15c3975d44e098729b18f2f8cf4e398534108a6d00e61bc6e0"
     },
     {
-      "bytes": 13669466,
+      "bytes": 13738170,
       "path": "duplicate_blocklist.txt.gz",
-      "sha256": "30abfe504064e3fa35ee45e6a1f8b5b72ad80fe2fb4e6f71a7058efc6b8d87ca"
+      "sha256": "2e474a71508c9225290972c23147c4015d0cac9a4235451a67c6586f8b208830"
     },
     {
-      "bytes": 39999994,
+      "bytes": 39999998,
       "path": "chunks/combined_blocklist_part_001.txt",
-      "sha256": "a056a21dd038149f9b4e0bbb464ebcebb9d545867092a7c68683320d65d0f33d"
+      "sha256": "762c5fc948ac2fc674a65842b7cf93882a9273fc77ce21f9811491f674e6b62b"
     },
     {
-      "bytes": 39999994,
+      "bytes": 39999985,
       "path": "chunks/combined_blocklist_part_002.txt",
-      "sha256": "39ac3cc2c2460997656b2766159fb5a25bd26b6abb0def455772f2c0ee545afb"
+      "sha256": "14604d270782dc1009d38433e816c2a8e3158c88018ae84db6335bc3469d2610"
     },
     {
-      "bytes": 39999994,
+      "bytes": 39999991,
       "path": "chunks/combined_blocklist_part_003.txt",
-      "sha256": "c17e858fb7215a78caf49c2e0b0ce6f4b29839ebcfd304e9502902b40d11fb98"
+      "sha256": "f5284f9a4551a0cb43570c4f259281780d4d7a5eaee6e364747ba22b298bf016"
     },
     {
-      "bytes": 3062004,
+      "bytes": 3141459,
       "path": "chunks/combined_blocklist_part_004.txt",
-      "sha256": "1c2ee917888158c7bde47cb0edd4ab01a7b0bbdb25f39030e7bdbc6dc39089f3"
+      "sha256": "14016e17b9fb1edc3161b17856ecf321f66422d111395674e30a76e7ff4bd06a"
     },
     {
-      "bytes": 12641691,
+      "bytes": 12635920,
       "path": "chunks/combined_blocklist_part_001.txt.gz",
-      "sha256": "ba6a95bdfd11a3d2016588fa55fc454254d78309efedb13f1954b2b1752ef05d"
+      "sha256": "00e28fa116e8b8f5455741aa9aec878c52753a005c566d637d42a303c7f32fed"
     },
     {
-      "bytes": 13011785,
+      "bytes": 13020442,
       "path": "chunks/combined_blocklist_part_002.txt.gz",
-      "sha256": "64a5a963f94d7c8c85cda2c513eea6165fa3d25df432158cb3be5878afa06490"
+      "sha256": "90ad6c4afbc7bada645f05445c58fff7b4c27544210c570d77e1b2e0523616f0"
     },
     {
-      "bytes": 12282619,
+      "bytes": 12285368,
       "path": "chunks/combined_blocklist_part_003.txt.gz",
-      "sha256": "dda7965a7dd5a1615238262cfb6b3a9760ed7242d4764c2c1d84a7b03d53bb83"
+      "sha256": "5ed0ba19034b8da195b7150b42ffdd9acd2591753eee3e807c272f214ec6a385"
     },
     {
-      "bytes": 1097108,
+      "bytes": 1120438,
       "path": "chunks/combined_blocklist_part_004.txt.gz",
-      "sha256": "0040279efad77376998625f7689fce50f63d23304affd5d80c9a0aa37368166f"
+      "sha256": "74c6e5412e7f64c439f2b3f1e63d304199c8dce4a39eb2f0d4fb0fc73025ddd7"
     }
   ],
-  "generated_at": "2026-12-08T10:32:11Z",
+  "generated_at": "2026-12-09T10:36:43Z",
   "processing": {
-    "duplicate_occurrences": 4082892,
-    "lines_processed": 10533528,
+    "duplicate_occurrences": 4096445,
+    "lines_processed": 10552932,
     "skip_reasons": {
-      "comment_or_header": 111320,
+      "comment_or_header": 111462,
       "cosmetic_rule": 475,
-      "empty_line": 57497,
-      "exception_rule": 358,
+      "empty_line": 57568,
+      "exception_rule": 359,
       "hosts_line_without_domain": 7,
       "invalid_domain": 3421,
       "line_without_valid_domain": 3420,
       "regex_rule": 96,
-      "source_request_error": 1,
+      "source_request_error": 2,
       "unsupported_line": 1
     },
-    "valid_domains_added": 6277462
+    "valid_domains_added": 6283099
   },
   "sources": {
     "configured": 88,
-    "failed": 1,
+    "failed": 2,
     "results": [
       {
-        "lines": 202086,
-        "new_domains": 201267,
+        "lines": 202470,
+        "new_domains": 201650,
         "status": "ok",
         "url": "https://adguardteam.github.io/HostlistsRegistry/assets/filter_1.txt"
       },
@@ -91,7 +91,7 @@
       },
       {
         "lines": 102250,
-        "new_domains": 65068,
+        "new_domains": 65066,
         "status": "ok",
         "url": "https://adguardteam.github.io/HostlistsRegistry/assets/filter_24.txt"
       },
@@ -102,8 +102,8 @@
         "url": "https://adguardteam.github.io/HostlistsRegistry/assets/filter_4.txt"
       },
       {
-        "lines": 271974,
-        "new_domains": 169555,
+        "lines": 272142,
+        "new_domains": 169551,
         "status": "ok",
         "url": "https://adguardteam.github.io/HostlistsRegistry/assets/filter_49.txt"
       },
@@ -114,19 +114,19 @@
         "url": "https://adguardteam.github.io/HostlistsRegistry/assets/filter_3.txt"
       },
       {
-        "lines": 80618,
-        "new_domains": 50343,
+        "lines": 87689,
+        "new_domains": 56542,
         "status": "ok",
         "url": "https://adguardteam.github.io/HostlistsRegistry/assets/filter_33.txt"
       },
       {
-        "lines": 2424,
-        "new_domains": 1492,
+        "lines": 2461,
+        "new_domains": 1524,
         "status": "ok",
         "url": "https://adguardteam.github.io/HostlistsRegistry/assets/filter_11.txt"
       },
       {
-        "lines": 3580,
+        "lines": 3579,
         "new_domains": 336,
         "status": "ok",
         "url": "https://adguardteam.github.io/HostlistsRegistry/assets/filter_50.txt"
@@ -145,19 +145,19 @@
       },
       {
         "lines": 27243,
-        "new_domains": 17340,
+        "new_domains": 17370,
         "status": "ok",
         "url": "https://adguardteam.github.io/HostlistsRegistry/assets/filter_42.txt"
       },
       {
-        "lines": 936,
-        "new_domains": 562,
+        "lines": 953,
+        "new_domains": 581,
         "status": "ok",
         "url": "https://adguardteam.github.io/HostlistsRegistry/assets/filter_10.txt"
       },
       {
-        "lines": 148367,
-        "new_domains": 125768,
+        "lines": 149248,
+        "new_domains": 124033,
         "status": "ok",
         "url": "https://adguardteam.github.io/HostlistsRegistry/assets/filter_18.txt"
       },
@@ -168,32 +168,32 @@
         "url": "https://adguardteam.github.io/HostlistsRegistry/assets/filter_8.txt"
       },
       {
-        "lines": 816938,
-        "new_domains": 709094,
+        "lines": 825319,
+        "new_domains": 716166,
         "status": "ok",
         "url": "https://adguardteam.github.io/HostlistsRegistry/assets/filter_44.txt"
       },
       {
         "lines": 1912,
-        "new_domains": 1448,
+        "new_domains": 1447,
         "status": "ok",
         "url": "https://adguardteam.github.io/HostlistsRegistry/assets/filter_54.txt"
       },
       {
         "lines": 1410,
-        "new_domains": 320,
+        "new_domains": 319,
         "status": "ok",
         "url": "https://adguardteam.github.io/HostlistsRegistry/assets/filter_55.txt"
       },
       {
         "lines": 12499,
-        "new_domains": 3920,
+        "new_domains": 3928,
         "status": "ok",
         "url": "https://adguardteam.github.io/HostlistsRegistry/assets/filter_12.txt"
       },
       {
-        "lines": 15922,
-        "new_domains": 2806,
+        "lines": 15999,
+        "new_domains": 2810,
         "status": "ok",
         "url": "https://adguardteam.github.io/HostlistsRegistry/assets/filter_30.txt"
       },
@@ -211,7 +211,7 @@
       },
       {
         "lines": 101928,
-        "new_domains": 16182,
+        "new_domains": 16181,
         "status": "ok",
         "url": "https://adguardteam.github.io/HostlistsRegistry/assets/filter_21.txt"
       },
@@ -252,8 +252,8 @@
         "url": "https://adguardteam.github.io/HostlistsRegistry/assets/filter_61.txt"
       },
       {
-        "lines": 695211,
-        "new_domains": 680995,
+        "lines": 695565,
+        "new_domains": 681268,
         "status": "ok",
         "url": "https://adguardteam.github.io/HostlistsRegistry/assets/filter_47.txt"
       },
@@ -271,7 +271,7 @@
       },
       {
         "lines": 419989,
-        "new_domains": 347410,
+        "new_domains": 347375,
         "status": "ok",
         "url": "https://adguardteam.github.io/HostlistsRegistry/assets/filter_32.txt"
       },
@@ -294,8 +294,8 @@
         "url": "https://perflyst.github.io/PiHoleBlocklist/SmartTV-AGH.txt"
       },
       {
-        "lines": 64565,
-        "new_domains": 2919,
+        "lines": 63512,
+        "new_domains": 2771,
         "status": "ok",
         "url": "https://gitlab.com/andryou/block/raw/master/kouhai-strict-adblockplus"
       },
@@ -307,7 +307,7 @@
       },
       {
         "lines": 182451,
-        "new_domains": 148255,
+        "new_domains": 148253,
         "status": "ok",
         "url": "https://raw.githubusercontent.com/AdroitAdorKhan/antipopads-re/master/formats/filter.txt"
       },
@@ -325,13 +325,13 @@
       },
       {
         "lines": 5948,
-        "new_domains": 5646,
+        "new_domains": 5645,
         "status": "ok",
         "url": "https://hosts.anudeep.me/mirror/CoinMiner.txt"
       },
       {
         "lines": 234473,
-        "new_domains": 9453,
+        "new_domains": 9455,
         "status": "ok",
         "url": "https://raw.githubusercontent.com/bongochong/CombinedPrivacyBlockLists/master/cpbl-abp-list.txt"
       },
@@ -354,14 +354,14 @@
         "url": "https://s3.amazonaws.com/lists.disconnect.me/simple_malvertising.txt"
       },
       {
-        "lines": 1417,
-        "new_domains": 1393,
+        "lines": 1405,
+        "new_domains": 1381,
         "status": "ok",
         "url": "https://raw.githubusercontent.com/dibdot/DoH-IP-blocklists/master/doh-domains.txt"
       },
       {
-        "lines": 500682,
-        "new_domains": 62028,
+        "lines": 503151,
+        "new_domains": 56944,
         "status": "ok",
         "url": "https://hblock.molinero.dev/hosts_adblock.txt"
       },
@@ -373,24 +373,24 @@
       },
       {
         "lines": 300,
-        "new_domains": 5,
+        "new_domains": 6,
         "status": "ok",
         "url": "https://openphish.com/feed.txt"
       },
       {
-        "lines": 148393,
+        "lines": 149274,
         "new_domains": 0,
         "status": "ok",
         "url": "https://phishing.army/download/phishing_army_blocklist_extended.txt"
       },
       {
-        "lines": 87446,
-        "new_domains": 49152,
+        "lines": 87460,
+        "new_domains": 49157,
         "status": "ok",
         "url": "https://www.stopforumspam.com/downloads/toxic_domains_whole.txt"
       },
       {
-        "lines": 87361,
+        "lines": 87375,
         "new_domains": 0,
         "status": "ok",
         "url": "https://www.stopforumspam.com/downloads/toxic_domains_whole_filtered_250000.txt"
@@ -409,7 +409,7 @@
       },
       {
         "lines": 9985,
-        "new_domains": 5,
+        "new_domains": 6,
         "status": "ok",
         "url": "https://winhelp2002.mvps.org/hosts.txt"
       },
@@ -432,20 +432,20 @@
         "url": "https://raw.githubusercontent.com/symbuzzer/Turkish-Ad-Hosts/main/dns"
       },
       {
-        "lines": 216268,
-        "new_domains": 17803,
+        "lines": 217727,
+        "new_domains": 17867,
         "status": "ok",
         "url": "https://big.oisd.nl/"
       },
       {
         "lines": 2656406,
-        "new_domains": 2304067,
+        "new_domains": 2304523,
         "status": "ok",
         "url": "https://raw.githubusercontent.com/blocklistproject/Lists/master/malware.txt"
       },
       {
         "lines": 190228,
-        "new_domains": 179614,
+        "new_domains": 179603,
         "status": "ok",
         "url": "https://raw.githubusercontent.com/blocklistproject/Lists/master/phishing.txt"
       },
@@ -457,7 +457,7 @@
       },
       {
         "lines": 285204,
-        "new_domains": 233346,
+        "new_domains": 233347,
         "status": "ok",
         "url": "https://raw.githubusercontent.com/blocklistproject/Lists/master/fraud.txt"
       },
@@ -475,7 +475,7 @@
       },
       {
         "lines": 234038,
-        "new_domains": 87503,
+        "new_domains": 87507,
         "status": "ok",
         "url": "https://blocklistproject.github.io/Lists/adguard/ads-ags.txt"
       },
@@ -493,7 +493,7 @@
       },
       {
         "lines": 143889,
-        "new_domains": 65867,
+        "new_domains": 65868,
         "status": "ok",
         "url": "https://blocklistproject.github.io/Lists/tracking.txt"
       },
@@ -505,7 +505,7 @@
       },
       {
         "lines": 190487,
-        "new_domains": 9857,
+        "new_domains": 9859,
         "status": "ok",
         "url": "https://v.firebog.net/hosts/AdguardDNS.txt"
       },
@@ -570,9 +570,9 @@
         "url": "https://raw.githubusercontent.com/FadeMind/hosts.extras/master/add.Risk/hosts"
       },
       {
-        "lines": 2046,
-        "new_domains": 1982,
-        "status": "ok",
+        "error": "410 Client Error: Gone for url: https://bitbucket.org/ethanr/dns-blacklists/raw/8575c9f96e5b4a1308f2f12394abd86d0927a4a0/bad_lists/Mandiant_APT1_Report_Appendix_D.txt",
+        "lines": 0,
+        "status": "failed",
         "url": "https://bitbucket.org/ethanr/dns-blacklists/raw/8575c9f96e5b4a1308f2f12394abd86d0927a4a0/bad_lists/Mandiant_APT1_Report_Appendix_D.txt"
       },
       {
@@ -583,7 +583,7 @@
       },
       {
         "lines": 761614,
-        "new_domains": 452769,
+        "new_domains": 452793,
         "status": "ok",
         "url": "https://v.firebog.net/hosts/RPiList-Malware.txt"
       },
@@ -600,13 +600,13 @@
         "url": "https://raw.githubusercontent.com/AssoEchap/stalkerware-indicators/master/generated/hosts"
       },
       {
-        "lines": 259800,
-        "new_domains": 68470,
+        "lines": 260109,
+        "new_domains": 68545,
         "status": "ok",
         "url": "https://lists.cyberhost.uk/malware.txt"
       }
     ],
-    "successful": 87
+    "successful": 86
   },
   "version": "2.1"
 }
